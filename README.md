@@ -14,6 +14,7 @@ Currently available are:
 - [Zed](https://github.com/AineeJames/c3-zed)
 - [Kate](https://kate-editor.org/get-it/)
 - Lite-xl
+- [fresh](https://getfresh.dev) ([sources](https://github.com/sinelaw/fresh))
 
 Please note that since the language is still undergoing revisions, these may or may not be completely
 current.
